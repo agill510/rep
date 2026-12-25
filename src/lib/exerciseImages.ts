@@ -1,0 +1,32 @@
+import type { ImageSourcePropType } from 'react-native';
+
+// Low-poly renders (Higgsfield, gpt_image_2_6), 640x400.
+export const EXERCISE_IMAGES: Record<string, ImageSourcePropType> = {
+  pushup: require('../../assets/exercises/pushup.jpg'),
+  situp: require('../../assets/exercises/situp.jpg'),
+  pullup: require('../../assets/exercises/pullup.jpg'),
+  squat: require('../../assets/exercises/squat.jpg'),
+  dip: require('../../assets/exercises/dip.jpg'),
+  lunge: require('../../assets/exercises/lunge.jpg'),
+  burpee: require('../../assets/exercises/burpee.jpg'),
+  jumpjack: require('../../assets/exercises/jumpjack.jpg'),
+  crunch: require('../../assets/exercises/crunch.jpg'),
+  legraise: require('../../assets/exercises/legraise.jpg'),
+  chinup: require('../../assets/exercises/chinup.jpg'),
+  plank: require('../../assets/exercises/plank.jpg'),
+  bench: require('../../assets/exercises/bench.jpg'),
+  bbsquat: require('../../assets/exercises/bbsquat.jpg'),
+  deadlift: require('../../assets/exercises/deadlift.jpg'),
+  ohp: require('../../assets/exercises/ohp.jpg'),
+  curl: require('../../assets/exercises/curl.jpg'),
+  row: require('../../assets/exercises/row.jpg'),
+  latpd: require('../../assets/exercises/latpd.jpg'),
+  legpress: require('../../assets/exercises/legpress.jpg'),
+  chestpress: require('../../assets/exercises/chestpress.jpg'),
+  cablerow: require('../../assets/exercises/cablerow.jpg'),
+  legext: require('../../assets/exercises/legext.jpg'),
+  legcurl: require('../../assets/exercises/legcurl.jpg'),
+  shoulderpress: require('../../assets/exercises/shoulderpress.jpg'),
+  pushdown: require('../../assets/exercises/pushdown.jpg'),
+  calf: require('../../assets/exercises/calf.jpg'),
+};
